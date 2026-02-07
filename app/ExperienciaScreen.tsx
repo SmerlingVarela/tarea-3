@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { ActivityIndicator, Platform, StyleSheet, Text, View } from 'react-native';
 import { WebView } from 'react-native-webview';
 
-const YOUTUBE_URL = 'https://www.youtube.com/embed/dQw4w9WgXcQ';
+const YOUTUBE_URL = 'https://youtu.be/WaCDfuycyOY';
 
 export default function ExperienciaScreen() {
     const [loading, setLoading] = useState(true);
